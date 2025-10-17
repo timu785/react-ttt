@@ -1,0 +1,26 @@
+.board{
+    border: min(1.5vh, 1.5vw) solid #2f3e44;
+    border-radius: min(5vh, 5vw);
+    margin: min(5vh, 5vw);
+    height: min(90vh, 90vw);
+    aspect-ratio: 1 / 1;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+}
+
+.field{
+    font-size: min(38vh, 38vw);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    user-select: none;
+/*     color: white;
+ */}
+.xcell {
+    color: #ffe700;
+}
+.ocell {
+    color: #ffa9ea;
+}

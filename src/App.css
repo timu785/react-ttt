@@ -1,0 +1,40 @@
+@font-face {
+  font-family: 'cert';
+  src: url('../public/Certificate.ttf') format('truetype');
+}
+*{
+  box-sizing: border-box;
+  margin: 0px;
+  padding: 0px;
+  color: #2f3e44; 
+  font-family: 'cert';
+}
+
+body{
+  background-color: #9fc2c8;
+  filter:blur(min(0.07vh, 0.07vw));
+}
+body::before{
+  content:"";
+  position: absolute;
+  inset: 0;
+  background-image: url(../public/overlay.png);
+  background-position: center;
+  background-size: cover;
+  opacity: 0.36;
+  pointer-events: none;
+  user-select: none;
+
+}
+main{
+  min-height: 100vh;
+/*   background-color: #86b6c4;
+ */  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+
+
+
